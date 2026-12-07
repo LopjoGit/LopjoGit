@@ -58,7 +58,7 @@ Atualmente, aplico meus conhecimentos em **JavaScript** e **CSS** para estrutura
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Rubik+Burned&size=50&duration=3000&pause=1500&color=D946EF&center=true&vCenter=true&repeat=true&width=850&height=95&lines=STARRNOVA+MY+BELOVED" alt="Obrigado por visitar" />
+    <img src="https://readme-typing-svg.demolab.com?font=Rubik+Burned&size=50&duration=3000&pause=1500&color=D946EF&center=true&vCenter=true&repeat=true&width=850&height=95&lines="INSIRA+TEXTO+DE+GRATIDÃO+PELA+VISITA" alt="Obrigado por visitar" />
   </a>
 </div>
 
