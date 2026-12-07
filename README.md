@@ -1,14 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0720,50:4c1d95,100:a855f7&height=200&section=header&text=LOPJOGIT&fontSize=52&fontColor=e9d5ff&animation=fadeIn&fontAlignY=40&desc=DESENVOLVIMENTO%20DE%20SOFTWARE%20%26%20GAME%20DESIGN&descAlignY=65&descSize=14&descColor=c084fc" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=54&duration=2500&pause=99999&color=C084FC&center=true&vCenter=true&repeat=false&width=600&height=80&lines=LOPJOGIT" alt="LOPJOGIT" />
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1000&color=A855F7&center=true&vCenter=true&repeat=true&width=680&height=40&lines=DESENVOLVIMENTO+DE+SOFTWARE+%26+GAME+DESIGN;ESTUDANTE+DE+T.I.+%7C+WEB%2C+LUA+%26+PYTHON;S%C3%8DNTESE+VOCAL%2C+ANALOG+HORROR+%26+JOGOS+INDIE" alt="Subtítulo animado" />
 </div>
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3200&pause=1000&color=C084FC&center=true&vCenter=true&repeat=true&width=650&height=45&lines=Iniciando+ambiente+de+desenvolvimento...;Estudante+de+T.I.+%7C+Foco+em+L%C3%B3gica%2C+Web+e+Jogos+Indie;Explorando+s%C3%ADntese+vocal%2C+est%C3%A9tica+analog+e+sistemas+interativos." alt="Typing SVG" />
-  </a>
-</div>
-
-<br/>
+---
 
 ### Sobre
 
@@ -37,10 +33,10 @@ Atualmente, aplico meus conhecimentos em **JavaScript** e **CSS** para estrutura
 
 <div align="center">
   <a href="https://github.com/LopjoGit">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=LopjoGit&show_icons=true&bg_color=0f0720&title_color=c084fc&icon_color=a855f7&text_color=f3e8ff&border_color=3b0764&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LopjoGit&theme=dracula" alt="Estatísticas do GitHub" />
   </a>
   <a href="https://github.com/LopjoGit">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LopjoGit&layout=compact&bg_color=0f0720&title_color=a855f7&text_color=f3e8ff&border_color=3b0764&langs_count=6" alt="Linguagens mais usadas" />
+    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LopjoGit&theme=dracula" alt="Linguagens mais usadas" />
   </a>
 </div>
 
@@ -72,6 +68,4 @@ Atualmente, aplico meus conhecimentos em **JavaScript** e **CSS** para estrutura
   </a>
 </div>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:4c1d95,100:0f0720&height=100&section=footer" width="100%" />
-</div>
+---
