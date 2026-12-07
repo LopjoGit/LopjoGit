@@ -8,7 +8,7 @@
 
 ### Sobre
 
-Sou **LopjoGit**, estudante de Tecnologia da Informação (16 anos), construindo minha base em programação e desenvolvimento de software utilizando o **Visual Studio Code**. 
+Sou **LopjoGit**, estudante de Tecnologia da Informação, construindo minha base em programação e desenvolvimento de software utilizando o **Visual Studio Code**. 
 
 Meu interesse pela computação nasce da interseção entre código, design e narrativa interativa. Fora do editor de texto, minhas principais referências vêm da cultura indie, da síntese vocal (**UTAU**) e de obras de terror analógico como *The Walten Files*. No campo do desenvolvimento de jogos, busco estudar a arquitetura necessária para unir sistemas de simulação e rotina (inspirados em *Stardew Valley*) com mecânicas de exploração procedural e combate (*The Binding of Isaac*).
 
@@ -48,12 +48,6 @@ Atualmente, aplico meus conhecimentos em **JavaScript** e **CSS** para estrutura
   </a>
 </div>
 
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LopjoGit&bg_color=0f0720&color=c084fc&line=a855f7&point=e879f9&area=true&area_color=3b0764&hide_border=true&custom_title=Grafico%20de%20Contribuicoes" width="100%" alt="Gráfico de Contribuições" />
-</div>
-
 ---
 
 <div align="center">
@@ -64,7 +58,7 @@ Atualmente, aplico meus conhecimentos em **JavaScript** e **CSS** para estrutura
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Rubik+Burned&size=50&duration=3000&pause=1500&color=D946EF&center=true&vCenter=true&repeat=true&width=850&height=95&lines=OBRIGADO+POR+VISITAR" alt="Obrigado por visitar" />
+    <img src="https://readme-typing-svg.demolab.com?font=Rubik+Burned&size=50&duration=3000&pause=1500&color=D946EF&center=true&vCenter=true&repeat=true&width=850&height=95&lines=STARRNOVA+MY+BELOVED" alt="Obrigado por visitar" />
   </a>
 </div>
 
